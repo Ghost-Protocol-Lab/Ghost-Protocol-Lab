@@ -5,8 +5,11 @@
 <br>
 
 <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/"><img alt="Website" src="https://img.shields.io/badge/Website-12704a?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/about.html"><img alt="About" src="https://img.shields.io/badge/About-1a1f26?style=for-the-badge&logoColor=39ff9c"></a>
 <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/services.html"><img alt="Services" src="https://img.shields.io/badge/Services-5b3fb0?style=for-the-badge&logoColor=white"></a>
+<a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/pricing.html"><img alt="Pricing" src="https://img.shields.io/badge/Pricing-1a1f26?style=for-the-badge&logoColor=39ff9c"></a>
 <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/free.html"><img alt="Free Stuff" src="https://img.shields.io/badge/Free_Stuff-1a1f26?style=for-the-badge&logoColor=39ff9c"></a>
+<a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/events.html"><img alt="Events" src="https://img.shields.io/badge/Events-1a1f26?style=for-the-badge&logoColor=39ff9c"></a>
 <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/contact.html"><img alt="Contact" src="https://img.shields.io/badge/Contact-7a1b24?style=for-the-badge&logoColor=white"></a>
 
 </div>
@@ -19,7 +22,7 @@
 
 We help organizations understand where trust breaks down. We simulate credible threats, test exposed surfaces, and turn findings into clear decisions. No theater. No noise. Just disciplined work, documented honestly.
 
-**The mission:** find what hides in the gaps between assumptions. We work with authorization, restraint, and a respect for the systems people depend on. The full story is on our [website](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/).
+**The mission:** find what hides in the gaps between assumptions. We work with authorization, restraint, and a respect for the systems people depend on. The full story is on our [About + Mission page](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/about.html): the mission, the vision, our five core values and the six steps every engagement follows.
 
 <div align="center">
 
@@ -46,13 +49,13 @@ Every engagement is scoped first, authorized in writing, documented throughout a
 | 🛠️ | **Custom Red Team Tooling** | A scoped tooling need for authorized testing and defense, with requirements and delivery agreed up front. | Defined scope · delivery documentation · handoff |
 
 > [!NOTE]
-> Ready to talk scope? Start from the [contact page](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/contact.html) on our website.
+> Ready to talk scope? Final pricing is agreed after a scoping call, and nothing starts without written authorization. See [pricing](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/pricing.html), look at the [sample reports](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/sample-reports.html) (mock reports, fictional data), then start from the [contact page](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/contact.html).
 
 <img src="https://raw.githubusercontent.com/Ghost-Protocol-Lab/.github/main/profile/assets/divider.svg" alt="" width="100%">
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Ghost-Protocol-Lab/.github/main/profile/assets/header-lab.svg" alt="In the lab" width="100%"></h2>
 
-Tools in development for authorized testing and defense. Quietly useful. Carefully made. All of them are still **planned**, and no tooling or operational instructions are published. See the [roadmap](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/tools.html) on the website.
+Tools in development for authorized testing and defense. Quietly useful. Carefully made. All six are still **planned**, and no tooling or operational instructions are published. See the [roadmap](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/tools.html) on the website.
 
 <div align="center">
 
@@ -61,6 +64,9 @@ Tools in development for authorized testing and defense. Quietly useful. Careful
 | `GH-001` | **GHOSTGRID** | ![Planned](https://img.shields.io/badge/PLANNED-5b3fb0?style=flat-square) |
 | `GH-002` | **GHOSTPROXY** | ![Planned](https://img.shields.io/badge/PLANNED-5b3fb0?style=flat-square) |
 | `GH-003` | **GHOSTPROBE** | ![Planned](https://img.shields.io/badge/PLANNED-5b3fb0?style=flat-square) |
+| `GH-004` | **GHOSTPERSONA** | ![Planned](https://img.shields.io/badge/PLANNED-5b3fb0?style=flat-square) |
+| `GH-005` | **GHOSTFORGE** | ![Planned](https://img.shields.io/badge/PLANNED-5b3fb0?style=flat-square) |
+| `GH-006` | **GHOSTDEFENDER** | ![Planned](https://img.shields.io/badge/PLANNED-5b3fb0?style=flat-square) |
 
 </div>
 
@@ -74,7 +80,7 @@ Learn in the open. Everything below is free, and none of it needs a scope call. 
 |---|---|---|---|
 | 📝 | **Writeups** | Sanitized writeups on every field of cyber, from labs, CTF-style challenges and our own practice environments. | [Damn_Practical_Write_Ups](https://github.com/Ghost-Protocol-Lab/Damn_Practical_Write_Ups) |
 | 📡 | **Cyber Posts** | Short security posts, tips and updates. | Coming soon |
-| 📅 | **Events** | Workshops, talks, CTF nights and community meetups. | [Damn_Practical_EventHub](https://github.com/Ghost-Protocol-Lab/Damn_Practical_EventHub) · [Damn_Practical_EventFinder](https://github.com/Ghost-Protocol-Lab/Damn_Practical_EventFinder) |
+| 📅 | **Events** | Workshops, talks, CTF nights and community meetups. See the [events page](https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/events.html). | [Damn_Practical_EventHub](https://github.com/Ghost-Protocol-Lab/Damn_Practical_EventHub) · [Damn_Practical_EventFinder](https://github.com/Ghost-Protocol-Lab/Damn_Practical_EventFinder) |
 | 📬 | **Newsletter** | Security learning and updates, delivered free. | Coming soon |
 | 🎮 | **Activities** | Hands-on exercises and daily fun tasks. Learn by doing. | [Damn_Practical_Activities](https://github.com/Ghost-Protocol-Lab/Damn_Practical_Activities) |
 | 👥 | **Communities** | A place to ask questions and share what you learn. | Coming soon |
@@ -103,6 +109,8 @@ These are the ground rules for everything we do and every space we run.
 
 <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/contact.html"><img alt="Contact Ghost Protocol Labs" src="https://img.shields.io/badge/Contact_GHPL-12704a?style=for-the-badge&logoColor=white"></a>
 <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/"><img alt="Visit the website" src="https://img.shields.io/badge/Visit_the_website-5b3fb0?style=for-the-badge&logoColor=white"></a>
+
+<sub>The quiet part of the site: <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/past-engagements.html">Past Engagements</a> · <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/trophy-room.html">Trophy Room</a> · <a href="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/achievements.html">Achievements</a>. Sealed until clients give permission.</sub>
 
 <!--
 TODO: add your real channels here once they exist, then delete this comment wrapper.

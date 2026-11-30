@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Free Stuff | GHPL</title>
-  <meta name="description" content="Free GHPL community resources: writeups, cyber posts, events, a newsletter, hands-on activities and community spaces.">
+  <meta name="description" content="Free GHPL community resources: writeups, cyber posts, events, activities, newsletters, and communities.">
   <meta name="theme-color" content="#0b0d10">
   <meta name="color-scheme" content="dark">
   <!-- If the site is served from a different address, change the absolute URLs below (canonical, og:url, og:image, twitter:image) -->
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ghost Protocol Labs">
   <meta property="og:title" content="Free Stuff | GHPL">
-  <meta property="og:description" content="Free GHPL community resources: writeups, cyber posts, events, a newsletter, hands-on activities and community spaces.">
+  <meta property="og:description" content="Free GHPL community resources: writeups, cyber posts, events, activities, newsletters, and communities.">
   <meta property="og:url" content="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/free.html">
   <meta property="og:image" content="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
   <meta property="og:image:alt" content="Ghost Protocol Labs. Unseen. Unheard. Unrelenting. A moonlit graveyard with floating ghosts.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Free Stuff | GHPL">
-  <meta name="twitter:description" content="Free GHPL community resources: writeups, cyber posts, events, a newsletter, hands-on activities and community spaces.">
+  <meta name="twitter:description" content="Free GHPL community resources: writeups, cyber posts, events, activities, newsletters, and communities.">
   <meta name="twitter:image" content="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/assets/og-image.png">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -60,12 +60,19 @@
       <svg width="22" height="28" viewBox="0 0 56 72" aria-hidden="true"><use href="#gh"/></svg>
       <span><span class="full">GHOST PROTOCOL LABS</span> <small>GHPL</small></span>
     </a>
-    <nav aria-label="Primary">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span><b class="sr-only">Toggle navigation</b></button>
+    <nav id="site-menu" aria-label="Primary">
       <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="sample-reports.html">Reports</a></li>
         <li><a href="tools.html">Tools</a></li>
-        <li><a href="free.html">Free Stuff</a></li>
+        <li><a href="free.html" class="nav-free">Free Stuff</a></li>
+        <li><a href="events.html">Events</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="contact.html">Begin a scope &#8599;</a></li>
       </ul>
     </nav>
   </header>
@@ -76,57 +83,64 @@
       <header class="pagehead reveal">
         <p class="eyebrow">11 / FREE STUFF</p>
         <h1>What we give <em>back.</em></h1>
-        <p class="lede">Free resources for curious people who want to learn, practice, and ask better security questions, without gatekeeping.</p>
+        <p class="lede">Free resources for curious people who want to learn, practice, and ask better security questions—without the gatekeeping theater.</p>
         <ul class="tags"><li>ACCESS / <b>OPEN</b></li><li>PRICE / <b>FREE</b></li></ul>
       </header>
 
       <section class="fsec reveal" id="writeups" aria-labelledby="writeups-title">
         <p class="eyebrow">01 / WRITEUPS</p>
         <h2 id="writeups-title">Lessons from <em>the lab.</em></h2>
-        <p>Free, sanitized writeups from labs, CTF-style challenges, and GHPL's own practice environments.</p>
-        <p class="note">Writeups cover labs, CTFs, and authorized practice targets only. No client data, ever.</p>
-        <p class="links-inline"><a href="https://github.com/Ghost-Protocol-Lab/Damn_Practical_Write_Ups" target="_blank" rel="noopener">Read the writeups &#8599;</a></p>
+        <p>Free, sanitized writeups from labs, CTF-style challenges, and our own practice environments.</p>
+        <div class="actions"><span class="freelink" data-free-link="github_writeups" data-link-label="Browse Writeups on GitHub"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span></div>
+        <div class="wcards">
+          <article class="card wcard"><span class="pill">[CATEGORY]</span><h3>[WRITEUP TITLE PLACEHOLDER]</h3><p class="fine">DATE / [TBD]</p><button class="btn" type="button" disabled>Read</button></article>
+          <article class="card wcard"><span class="pill">[CATEGORY]</span><h3>[WRITEUP TITLE PLACEHOLDER]</h3><p class="fine">DATE / [TBD]</p><button class="btn" type="button" disabled>Read</button></article>
+          <article class="card wcard"><span class="pill">[CATEGORY]</span><h3>[WRITEUP TITLE PLACEHOLDER]</h3><p class="fine">DATE / [TBD]</p><button class="btn" type="button" disabled>Read</button></article>
+        </div>
+        <p class="note">Writeups cover labs, CTFs and authorized practice targets only. No client data, ever.</p>
       </section>
 
       <section class="fsec reveal" id="posts" aria-labelledby="posts-title">
         <p class="eyebrow">02 / CYBER POSTS</p>
         <h2 id="posts-title">Short signals. <em>Useful noise.</em></h2>
-        <p>Short security posts, tips, and updates between the deeper dives.</p>
+        <p>Short security posts, tips, and updates for the moments between the deep dives.</p>
+        <div class="socials" data-social-links="twitter,instagram,facebook"><span class="social"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span><span class="social"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span><span class="social"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span></div>
         <div class="phs"><div class="ph">[POST PLACEHOLDER]</div><div class="ph">[POST PLACEHOLDER]</div><div class="ph">[POST PLACEHOLDER]</div></div>
       </section>
 
-      <section class="fsec reveal" id="events" aria-labelledby="events-title">
+      <section class="fsec reveal" id="events" aria-labelledby="free-events-title">
         <p class="eyebrow">03 / EVENTS</p>
-        <h2 id="events-title">Learn <em>together.</em></h2>
-        <p>Workshops, talks, CTF nights, and meetups. Details will appear here when events are announced.</p>
-        <div class="ph empty">NO EVENTS ANNOUNCED YET</div>
-        <p class="links-inline" style="margin-top:16px"><a href="https://github.com/Ghost-Protocol-Lab/Damn_Practical_EventHub" target="_blank" rel="noopener">Event Hub &#8599;</a><a href="https://github.com/Ghost-Protocol-Lab/Damn_Practical_EventFinder" target="_blank" rel="noopener">Event Finder &#8599;</a></p>
+        <h2 id="free-events-title">Learn <em>together.</em></h2>
+        <p>Workshops, talks, CTF nights, and community meetups. Details will appear when there is something to announce.</p>
+        <div class="evpreview" data-free-event-preview><p class="eyebrow">NO EVENTS ANNOUNCED YET</p></div>
+        <div class="actions"><a class="btn" href="events.html">View All Events &rarr;</a></div>
       </section>
 
       <section class="fsec reveal" id="newsletter" aria-labelledby="newsletter-title">
         <p class="eyebrow">04 / NEWSLETTER</p>
         <h2 id="newsletter-title">Keep the <em>signal.</em></h2>
-        <p>A free newsletter on security learning and updates.</p>
-        <ul class="tags"><li>FREQUENCY / <b>[FREQUENCY TBD]</b></li></ul>
-        <form class="intake" onsubmit="return false" aria-label="Newsletter (not live)">
-          <div class="field"><label for="nl-email">Email</label><input id="nl-email" type="email" placeholder="you@example.com" disabled></div>
-          <p class="fine">Subscribing happens on the newsletter platform, not on this site. Nothing is collected here.</p>
+        <p>A free newsletter for security learning and updates. Frequency: <span class="redacted">[FREQUENCY TBD]</span>.</p>
+        <div class="actions"><span class="freelink" data-free-link="substack" data-link-label="Read on Substack"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span><span class="freelink" data-free-link="beehiiv" data-link-label="Read on beehiiv"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span></div>
+        <form class="intake" onsubmit="return false" aria-label="Visual newsletter subscription form">
+          <div class="field"><label for="nl-email">EMAIL</label><input id="nl-email" type="email" placeholder="email@example.com" disabled></div>
+          <button class="btn" type="button" disabled>Subscription happens on the newsletter platform</button>
         </form>
       </section>
 
       <section class="fsec reveal" id="activities" aria-labelledby="activities-title">
         <p class="eyebrow">05 / ACTIVITIES</p>
         <h2 id="activities-title">Practice <em>practically.</em></h2>
-        <p>Hands-on exercises for learning by doing.</p>
-        <div class="preview" role="img" aria-label="Preview image placeholder">[PREVIEW IMAGE]</div>
-        <p class="links-inline"><a class="btn" href="https://github.com/Ghost-Protocol-Lab/Damn_Practical_Activities" target="_blank" rel="noopener">Open the activities &#8599;</a></p>
-        <p class="fine">Opens the activities site in a new tab.</p>
+        <p>Hands-on practical activities and exercises for learning through doing.</p>
+        <div class="actions"><span class="freelink" data-free-link="activities" data-link-label="Open Practical Activities"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span></div>
+        <p class="note">Opens our activities site in a new tab.</p>
+        <div class="preview" role="img" aria-label="Preview image placeholder">[PREVIEW IMAGE PLACEHOLDER]</div>
       </section>
 
       <section class="fsec reveal" id="communities" aria-labelledby="communities-title">
         <p class="eyebrow">06 / COMMUNITIES</p>
         <h2 id="communities-title">Find your <em>people.</em></h2>
         <p>Join the conversation, ask questions, and share what you learn.</p>
+        <div class="socials" data-social-links="discord,reddit,telegram"><span class="social"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span><span class="social"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span><span class="social"><button class="btn" type="button" disabled aria-disabled="true">[LINK NOT SET]</button></span></div>
         <p class="eyebrow" style="margin-top:22px">COMMUNITY GUIDELINES</p>
         <ol class="guides">
           <li>Be respectful.</li>
@@ -137,30 +151,57 @@
         </ol>
       </section>
 
-      <section class="ctablock reveal" aria-labelledby="explore-title">
+      <section class="ctablock reveal" aria-labelledby="free-cta-title">
         <p class="eyebrow">KEEP EXPLORING</p>
-        <h2 id="explore-title">Stay curious. <em>Stay authorized.</em></h2>
+        <h2 id="free-cta-title">Stay curious. <em>Stay authorized.</em></h2>
         <a class="btn btn--primary" href="contact.html">Talk to GHPL &#8599;</a>
       </section>
     </div>
   </main>
 
+  <div class="wrap">
+    <div class="freebanner" data-free-banner role="region" aria-label="Free resources">
+      <span class="freebanner__msg">Learning is free. Explore our free resources.</span>
+      <div class="freebanner__actions">
+        <a class="btn" href="free.html">Free Stuff &#8599;</a>
+        <button class="linkbtn" type="button" data-dismiss-free-banner>Dismiss</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="footer__rip">
       <p class="footer__title">Authorized engagements only.</p>
-      <p class="muted">Ghost Protocol Labs &middot; GHPL &middot; Unseen. Unheard. Unrelenting.</p>
-      <p class="footer__status">STATUS / AUTHORIZED ENGAGEMENTS ONLY</p>
-      <ul class="footer__nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="tools.html">Tools</a></li>
-        <li><a href="free.html">Free Stuff</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      <p class="muted">We were never here.</p>
+      <div class="footer__cols">
+        <div>
+          <p class="eyebrow">EXPLORE</p>
+          <ul class="footer__nav">
+          <li><a href="about.html">About + Mission</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="sample-reports.html">Sample Reports</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="free.html">Free Stuff</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">THE ARCHIVE</p>
+          <ul class="footer__nav">
+          <li><a href="past-engagements.html">Past Engagements</a></li>
+          <li><a href="trophy-room.html">Trophy Room</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__status">&copy; <span data-year>2026</span> GHPL &middot; Authorized engagements only &middot; No unauthorized access</p>
     </div>
     <div class="graveyard graveyard--footer" aria-hidden="true"></div>
   </footer>
 
+  <script src="js/events-data.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

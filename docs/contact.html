@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | GHPL</title>
-  <meta name="description" content="GHPL contact channels are not live yet. Authorized engagement inquiries will be supported in the future.">
+  <meta name="description" content="GHPL contact channels are not live yet. Authorized engagement inquiries will be supported here in the future.">
   <meta name="theme-color" content="#0b0d10">
   <meta name="color-scheme" content="dark">
   <!-- If the site is served from a different address, change the absolute URLs below (canonical, og:url, og:image, twitter:image) -->
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ghost Protocol Labs">
   <meta property="og:title" content="Contact | GHPL">
-  <meta property="og:description" content="GHPL contact channels are not live yet. Authorized engagement inquiries will be supported in the future.">
+  <meta property="og:description" content="GHPL contact channels are not live yet. Authorized engagement inquiries will be supported here in the future.">
   <meta property="og:url" content="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/contact.html">
   <meta property="og:image" content="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
   <meta property="og:image:alt" content="Ghost Protocol Labs. Unseen. Unheard. Unrelenting. A moonlit graveyard with floating ghosts.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact | GHPL">
-  <meta name="twitter:description" content="GHPL contact channels are not live yet. Authorized engagement inquiries will be supported in the future.">
+  <meta name="twitter:description" content="GHPL contact channels are not live yet. Authorized engagement inquiries will be supported here in the future.">
   <meta name="twitter:image" content="https://ghost-protocol-lab.github.io/Ghost-Protocol-Lab/assets/og-image.png">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -60,12 +60,19 @@
       <svg width="22" height="28" viewBox="0 0 56 72" aria-hidden="true"><use href="#gh"/></svg>
       <span><span class="full">GHOST PROTOCOL LABS</span> <small>GHPL</small></span>
     </a>
-    <nav aria-label="Primary">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span><b class="sr-only">Toggle navigation</b></button>
+    <nav id="site-menu" aria-label="Primary">
       <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="sample-reports.html">Reports</a></li>
         <li><a href="tools.html">Tools</a></li>
-        <li><a href="free.html">Free Stuff</a></li>
+        <li><a href="free.html" class="nav-free">Free Stuff</a></li>
+        <li><a href="events.html">Events</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="contact.html">Begin a scope &#8599;</a></li>
       </ul>
     </nav>
   </header>
@@ -76,7 +83,7 @@
       <header class="pagehead reveal">
         <p class="eyebrow">04 / CONTACT</p>
         <h1>The channel is <em>quiet.</em></h1>
-        <p class="lede">GHPL is preparing its contact process. Nothing on this page is live, and no information is collected, transmitted, or stored.</p>
+        <p class="lede">GHPL is preparing its contact process. Nothing on this page is live yet. No information is collected, transmitted, or stored.</p>
         <ul class="tags"><li>CHANNEL / <b>OFFLINE</b></li><li class="is-off">STATUS / <b>NOT LIVE</b></li></ul>
       </header>
 
@@ -85,7 +92,7 @@
         <div>
           <small>SYSTEM NOTICE</small>
           <h2>CONTACT CHANNELS <em>NOT LIVE YET</em></h2>
-          <p>Please do not send sensitive information through this page. The form below is a visual layout only. It cannot submit or store anything.</p>
+          <p>Do not send sensitive information through this page. The form below is a visual layout only and cannot submit or store anything.</p>
         </div>
       </div>
 
@@ -108,37 +115,65 @@
         <div class="sechead reveal">
           <p class="eyebrow">INQUIRY INTAKE / OFFLINE</p>
           <h2 class="section-title" id="intake-title"><span>Scope your <em>inquiry.</em></span></h2>
-          <p class="fine">The form is disabled until contact channels are activated.</p>
+          <p class="fine">This form is disabled until contact channels are activated.</p>
         </div>
-        <form class="intake reveal" onsubmit="return false" aria-label="Inquiry form (not live)">
+        <form class="intake reveal" onsubmit="return false" aria-describedby="form-status">
           <div class="row">
-            <div class="field"><label for="f-name">Name</label><input id="f-name" type="text" disabled></div>
-            <div class="field"><label for="f-org">Organization</label><input id="f-org" type="text" disabled></div>
+            <div class="field"><label for="f-name">Name</label><input id="f-name" type="text" disabled placeholder="[NOT LIVE YET]"></div>
+            <div class="field"><label for="f-org">Organization</label><input id="f-org" type="text" disabled placeholder="[NOT LIVE YET]"></div>
           </div>
-          <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" disabled></div>
-          <div class="field"><label for="f-scope">Scope summary</label><textarea id="f-scope" disabled></textarea></div>
-          <button class="btn" type="button" disabled>Not live yet</button>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" disabled placeholder="[NOT LIVE YET]"></div>
+          <div class="field"><label for="f-scope">Scope summary</label><textarea id="f-scope" rows="5" disabled placeholder="[NOT LIVE YET]"></textarea></div>
+          <button class="btn btn--primary" type="submit" disabled>Not live yet</button>
+          <p id="form-status" class="fine">NO SEND / NO STORAGE / NO CHANNEL</p>
         </form>
       </section>
     </div>
   </main>
 
+  <div class="wrap">
+    <div class="freebanner" data-free-banner role="region" aria-label="Free resources">
+      <span class="freebanner__msg">Learning is free. Explore our free resources.</span>
+      <div class="freebanner__actions">
+        <a class="btn" href="free.html">Free Stuff &#8599;</a>
+        <button class="linkbtn" type="button" data-dismiss-free-banner>Dismiss</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="footer__rip">
       <p class="footer__title">Authorized engagements only.</p>
-      <p class="muted">Ghost Protocol Labs &middot; GHPL &middot; Unseen. Unheard. Unrelenting.</p>
-      <p class="footer__status">NO SEND / NO STORAGE / NO CHANNEL.</p>
-      <ul class="footer__nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="tools.html">Tools</a></li>
-        <li><a href="free.html">Free Stuff</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      <p class="muted">We were never here.</p>
+      <div class="footer__cols">
+        <div>
+          <p class="eyebrow">EXPLORE</p>
+          <ul class="footer__nav">
+          <li><a href="about.html">About + Mission</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="sample-reports.html">Sample Reports</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="free.html">Free Stuff</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">THE ARCHIVE</p>
+          <ul class="footer__nav">
+          <li><a href="past-engagements.html">Past Engagements</a></li>
+          <li><a href="trophy-room.html">Trophy Room</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__status">&copy; <span data-year>2026</span> GHPL &middot; Authorized engagements only &middot; No unauthorized access</p>
     </div>
     <div class="graveyard graveyard--footer" aria-hidden="true"></div>
   </footer>
 
+  <script src="js/events-data.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

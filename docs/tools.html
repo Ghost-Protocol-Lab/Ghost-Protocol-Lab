@@ -60,12 +60,19 @@
       <svg width="22" height="28" viewBox="0 0 56 72" aria-hidden="true"><use href="#gh"/></svg>
       <span><span class="full">GHOST PROTOCOL LABS</span> <small>GHPL</small></span>
     </a>
-    <nav aria-label="Primary">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span><b class="sr-only">Toggle navigation</b></button>
+    <nav id="site-menu" aria-label="Primary">
       <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="sample-reports.html">Reports</a></li>
         <li><a href="tools.html">Tools</a></li>
-        <li><a href="free.html">Free Stuff</a></li>
+        <li><a href="free.html" class="nav-free">Free Stuff</a></li>
+        <li><a href="events.html">Events</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="contact.html">Begin a scope &#8599;</a></li>
       </ul>
     </nav>
   </header>
@@ -80,37 +87,104 @@
         <ul class="tags"><li>INTERNAL / <b>PRIVATE</b></li><li>RELEASE / <b>PLANNED</b></li></ul>
       </header>
 
-      <section class="section section--tight" aria-labelledby="roadmap-title">
-        <div class="sechead reveal">
-          <p class="eyebrow">CAPABILITY ROADMAP</p>
-          <h2 class="section-title" id="roadmap-title"><span>Names are not <em>instructions.</em></span></h2>
-          <div class="intro"><p>These entries describe planned or internal capabilities at a high level. No tooling, exploit, or operational instructions are published here.</p></div>
+      <section class="callout reveal" aria-labelledby="roadmap-title">
+        <p class="eyebrow">CAPABILITY ROADMAP</p>
+        <h2 id="roadmap-title">Names are not <em>instructions.</em></h2>
+        <p>These entries describe planned or internal capabilities at a high level. No tooling, exploit, or operational instructions are published here.</p>
+      </section>
+
+      <section class="section section--tight" aria-label="GHPL tools roadmap">
+        <div class="grid grid--3 tools">
+          <article class="card tool reveal">
+            <div class="price__top"><span>01 / GH-001</span><span>PLANNED</span></div>
+            <span class="tool__icon" aria-hidden="true">GH</span>
+            <h3 class="big">GHOSTGRID</h3>
+            <dl class="kv"><dt>STATUS</dt><dd>PLANNED</dd><dt>TARGET</dt><dd>[TBD]</dd></dl>
+            <p>Capability description <span class="redacted">[REDACTED]</span></p>
+          </article>
+          <article class="card tool reveal">
+            <div class="price__top"><span>02 / GH-002</span><span>PLANNED</span></div>
+            <span class="tool__icon" aria-hidden="true">GH</span>
+            <h3 class="big">GHOSTPROXY</h3>
+            <dl class="kv"><dt>STATUS</dt><dd>PLANNED</dd><dt>TARGET</dt><dd>[TBD]</dd></dl>
+            <p>Capability description <span class="redacted">[REDACTED]</span></p>
+          </article>
+          <article class="card tool reveal">
+            <div class="price__top"><span>03 / GH-003</span><span>PLANNED</span></div>
+            <span class="tool__icon" aria-hidden="true">GH</span>
+            <h3 class="big">GHOSTPROBE</h3>
+            <dl class="kv"><dt>STATUS</dt><dd>PLANNED</dd><dt>TARGET</dt><dd>[TBD]</dd></dl>
+            <p>Capability description <span class="redacted">[REDACTED]</span></p>
+          </article>
+          <article class="card tool reveal">
+            <div class="price__top"><span>04 / GH-004</span><span>PLANNED</span></div>
+            <span class="tool__icon" aria-hidden="true">GH</span>
+            <h3 class="big">GHOSTPERSONA</h3>
+            <dl class="kv"><dt>STATUS</dt><dd>PLANNED</dd><dt>TARGET</dt><dd>[TBD]</dd></dl>
+            <p>Capability description <span class="redacted">[REDACTED]</span></p>
+          </article>
+          <article class="card tool reveal">
+            <div class="price__top"><span>05 / GH-005</span><span>PLANNED</span></div>
+            <span class="tool__icon" aria-hidden="true">GH</span>
+            <h3 class="big">GHOSTFORGE</h3>
+            <dl class="kv"><dt>STATUS</dt><dd>PLANNED</dd><dt>TARGET</dt><dd>[TBD]</dd></dl>
+            <p>Capability description <span class="redacted">[REDACTED]</span></p>
+          </article>
+          <article class="card tool reveal">
+            <div class="price__top"><span>06 / GH-006</span><span>PLANNED</span></div>
+            <span class="tool__icon" aria-hidden="true">GH</span>
+            <h3 class="big">GHOSTDEFENDER</h3>
+            <dl class="kv"><dt>STATUS</dt><dd>PLANNED</dd><dt>TARGET</dt><dd>[TBD]</dd></dl>
+            <p>Capability description <span class="redacted">[REDACTED]</span></p>
+          </article>
         </div>
-        <ul class="projects reveal">
-          <li class="proj"><small>GH-001</small><b>GHOSTGRID</b><span class="status">PLANNED</span><br><span class="redacted">[SPEC REDACTED]</span></li>
-          <li class="proj"><small>GH-002</small><b>GHOSTPROXY</b><span class="status">PLANNED</span><br><span class="redacted">[SPEC REDACTED]</span></li>
-          <li class="proj"><small>GH-003</small><b>GHOSTPROBE</b><span class="status">PLANNED</span><br><span class="redacted">[SPEC REDACTED]</span></li>
-        </ul>
       </section>
     </div>
   </main>
 
+  <div class="wrap">
+    <div class="freebanner" data-free-banner role="region" aria-label="Free resources">
+      <span class="freebanner__msg">Learning is free. Explore our free resources.</span>
+      <div class="freebanner__actions">
+        <a class="btn" href="free.html">Free Stuff &#8599;</a>
+        <button class="linkbtn" type="button" data-dismiss-free-banner>Dismiss</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="footer__rip">
       <p class="footer__title">Authorized engagements only.</p>
-      <p class="muted">Ghost Protocol Labs &middot; GHPL &middot; Unseen. Unheard. Unrelenting.</p>
-      <p class="footer__status">STATUS / AUTHORIZED ENGAGEMENTS ONLY</p>
-      <ul class="footer__nav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="tools.html">Tools</a></li>
-        <li><a href="free.html">Free Stuff</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      <p class="muted">We were never here.</p>
+      <div class="footer__cols">
+        <div>
+          <p class="eyebrow">EXPLORE</p>
+          <ul class="footer__nav">
+          <li><a href="about.html">About + Mission</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="sample-reports.html">Sample Reports</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="free.html">Free Stuff</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">THE ARCHIVE</p>
+          <ul class="footer__nav">
+          <li><a href="past-engagements.html">Past Engagements</a></li>
+          <li><a href="trophy-room.html">Trophy Room</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__status">&copy; <span data-year>2026</span> GHPL &middot; Authorized engagements only &middot; No unauthorized access</p>
     </div>
     <div class="graveyard graveyard--footer" aria-hidden="true"></div>
   </footer>
 
+  <script src="js/events-data.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
